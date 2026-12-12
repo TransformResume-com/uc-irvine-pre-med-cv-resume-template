@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/uc-irvine-pre-med-cv-resume-template?ref=github)
 
-![UC Irvine Pre-Med CV Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a261c3-7104-759f-96cc-c392cc0b64dd/1797061289582.webp)
+![UC Irvine Pre-Med CV Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a261c3-7104-759f-96cc-c392cc0b64dd/1797063284294.webp)
 
 [Download the sample PDF](uc-irvine-pre-med-cv-resume-template.pdf)
 
