@@ -10,6 +10,14 @@
 
 A two-page CV for pre-med undergraduates. Lists education, coursework, research, clinical experience, projects, presentations, publications, honors, training and skills. Made for students applying to medical school, research programs or health internships.
 
+## Who this is for
+
+Students and graduates of UC Irvine Pre-Med (UCI) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+UC Irvine Pre-Med resume template, UC Irvine Pre-Med resume, UC Irvine Pre-Med CV, UCI resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
